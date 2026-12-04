@@ -1,0 +1,9 @@
+Pitches: 107233
+Accuracy: 57.35%
+Log loss: 0.9462
+Confusion matrix (rows = actual, columns = predicted):
+              fastb  offsp  break  slide
+fastball      51956   3051    701   4305
+offspeed      11634   3476    161    621
+breaking       6975    244    715    421
+slider        16544    868    208   5353
