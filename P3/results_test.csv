@@ -1,0 +1,8 @@
+model,acc,bal_acc,log_loss,recall_fastball,recall_slider,recall_offspeed,recall_breaking
+full model (selected),0.5763,0.3503,0.9507,0.8684,0.2582,0.1622,0.1124
+no pitch history,0.5732,0.3435,0.9581,0.8692,0.2494,0.1614,0.0939
+class-weighted loss,0.4304,0.5081,1.1338,0.3304,0.5262,0.5975,0.5782
+balanced training set,0.4134,0.4891,1.1764,0.3276,0.4783,0.548,0.6023
+league mix,0.563,0.25,1.1346,1.0,0.0,0.0,0.0
+pitcher mix (proposal baseline),0.5655,0.2697,1.0098,0.9663,0.0884,0.0103,0.0137
+pitcher x count mix,0.571,0.3131,0.9889,0.9162,0.1625,0.104,0.0695
