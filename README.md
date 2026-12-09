@@ -27,9 +27,9 @@ pip install -r requirements.txt
 
 Every stage uses one shared snapshot, `data/statcast_2026.csv.gz`
 (712,632 pitches; `split` column = train / dev / test, the earliest 70% / next 15% / latest 15%
-of games by date). It is too large for GitHub:
+of games by date):
 
-- **Fast:** download it from the team Google Drive folder into `data/`.
+- **Fast:** download it from the team Github into the Colab.
 - **From scratch:** `python P1/pipeline.py` pulls the season from Statcast (about 20+ minutes),
   saves the snapshot, and scores the baselines.
 
