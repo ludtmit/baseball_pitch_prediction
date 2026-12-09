@@ -33,14 +33,6 @@ of games by date):
 - **From scratch:** `python P1/pipeline.py` pulls the season from Statcast (about 20+ minutes),
   saves the snapshot, and scores the baselines.
 
-Load it from any stage (run from the repository root):
-
-```python
-from P1.pipeline import load_snapshot
-df = load_snapshot()
-train, dev = df[df["split"] == "train"], df[df["split"] == "dev"]
-```
-
 ## Run
 
 ```
